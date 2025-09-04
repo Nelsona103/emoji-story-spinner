@@ -312,15 +312,27 @@ const EmojiStorySpinner = () => {
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-lg shadow-lg p-6">
             <h2 className="text-xl font-semibold text-gray-800 mb-4">💡 Word Bank for Your Story</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
               
-              {/* Character Words */}
+              {/* Character 1 Words */}
               <div className="bg-purple-50 p-3 rounded-lg">
                 <h3 className="font-semibold text-purple-700 text-sm mb-2">
-                  {currentEmojis.character1.emoji} Character Words
+                  {currentEmojis.character1.emoji} Character 1 Words
                 </h3>
                 <div className="text-xs text-gray-700 space-y-1">
                   {getCharacterWords(currentEmojis.character1.label).map((word, index) => (
+                    <div key={index} className="bg-white px-2 py-1 rounded">{word}</div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Character 2 Words */}
+              <div className="bg-purple-50 p-3 rounded-lg">
+                <h3 className="font-semibold text-purple-700 text-sm mb-2">
+                  {currentEmojis.character2.emoji} Character 2 Words
+                </h3>
+                <div className="text-xs text-gray-700 space-y-1">
+                  {getCharacterWords(currentEmojis.character2.label).map((word, index) => (
                     <div key={index} className="bg-white px-2 py-1 rounded">{word}</div>
                   ))}
                 </div>
