@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/emoji-story-spinner/static/css/main.f971a948.css",
-    "main.js": "/emoji-story-spinner/static/js/main.c600170e.js",
+    "main.css": "/emoji-story-spinner/static/css/main.65c6bc2e.css",
+    "main.js": "/emoji-story-spinner/static/js/main.c26ac669.js",
     "index.html": "/emoji-story-spinner/index.html",
-    "main.f971a948.css.map": "/emoji-story-spinner/static/css/main.f971a948.css.map",
-    "main.c600170e.js.map": "/emoji-story-spinner/static/js/main.c600170e.js.map"
+    "main.65c6bc2e.css.map": "/emoji-story-spinner/static/css/main.65c6bc2e.css.map",
+    "main.c26ac669.js.map": "/emoji-story-spinner/static/js/main.c26ac669.js.map"
   },
   "entrypoints": [
-    "static/css/main.f971a948.css",
-    "static/js/main.c600170e.js"
+    "static/css/main.65c6bc2e.css",
+    "static/js/main.c26ac669.js"
   ]
 }
