@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/emoji-story-spinner/static/css/main.f971a948.css",
+    "main.js": "/emoji-story-spinner/static/js/main.c600170e.js",
+    "index.html": "/emoji-story-spinner/index.html",
+    "main.f971a948.css.map": "/emoji-story-spinner/static/css/main.f971a948.css.map",
+    "main.c600170e.js.map": "/emoji-story-spinner/static/js/main.c600170e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f971a948.css",
+    "static/js/main.c600170e.js"
+  ]
+}

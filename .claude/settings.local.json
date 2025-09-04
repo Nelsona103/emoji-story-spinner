@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\Users\\wjnel\\OneDrive - Fresno Unified School District\\LIF\\Emoji Story Spinner/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
